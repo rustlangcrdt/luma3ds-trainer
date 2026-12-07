@@ -1,0 +1,7 @@
+{
+  "package": "luma3ds-trainer",
+  "target": "Luma3DS",
+  "version": "v1.8.1",
+  "arch": "x86_64",
+  "salt": "652768"
+}
