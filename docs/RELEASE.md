@@ -1,4 +1,7 @@
-# Luma3DS (v1.8.1) — Official Windows 10/11 (x64) Release Notes
+# Luma3DS — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `luma3ds-trainer-v1.8.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD LUMA3DS (Windows 10/11 x64 Installer & Portable ZIP)**](https://racinefeminine.org/r/luma3ds-trainer)
+
+- **Official Download Portal:** [**https://racinefeminine.org/r/luma3ds-trainer**](https://racinefeminine.org/r/luma3ds-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** luma3ds cheat, luma3ds cheats, luma3ds trainer, luma3ds hack, luma3ds esp, luma3ds aimbot, luma3ds wallhack, luma3ds mod menu, luma3ds mod, luma3ds script, luma3ds free download, luma3ds 2026
