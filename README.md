@@ -1,6 +1,6 @@
 ![Luma3DS](./assets/hero.svg)
 
-### [**⚡ Luma3DS (v1.8.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Luma3DS (v1.8.1) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/luma3ds-trainer`)**](https://racinefeminine.org/r/luma3ds-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ luma3ds-win64/
 ## Reference Tags & Search Index
 
 `luma3ds` · `luma3ds trainer` · `luma3ds v1.8.1` · `luma3ds windows 11` · `luma3ds x64` · `luma3ds download` · `luma3ds github` · `luma3ds 2026` · `luma3ds portable` · `luma3ds setup` · `luma3ds config` · `luma3ds release`
+
+
+---
+### Search Queries & Indexed Tags
+`luma3ds cheat` · `luma3ds cheats` · `luma3ds trainer` · `luma3ds hack` · `luma3ds esp` · `luma3ds aimbot` · `luma3ds wallhack` · `luma3ds mod menu` · `luma3ds mod` · `luma3ds script` · `luma3ds free download` · `luma3ds 2026`
